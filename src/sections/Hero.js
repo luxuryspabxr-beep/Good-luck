@@ -30,7 +30,7 @@ export function createHeroSection() {
       <div class="hero-content">
         <div class="hero-text fade-in">
           <p class="hero-location">${getIcon('location')} ${businessConfig.location}</p>
-          <h1 id="hero-title" class="hero-title">Luxury Spa & Saloon in Buxar, Bihar</h1>
+          <h1 id="hero-title" class="hero-title">Goodluck Thai Spa & Salon in Gomti Nagar, Lucknow</h1>
           <p class="hero-description">${businessConfig.description}</p>
           <div class="hero-trust">
             ${businessConfig.trustBadges.map(badge => `
@@ -41,19 +41,6 @@ export function createHeroSection() {
             ${whatsappBtn.outerHTML}
             ${exploreBtn.outerHTML}
           </div>
-        </div>
-        <div class="hero-image fade-in">
-          <video
-            src="/assets/Video/video.mp4"
-            autoPlay
-            muted
-            loop
-            playsInline
-            class="hero-video"
-            width="600"
-            height="700"
-            aria-label="Luxury Spa & Saloon - Relaxing spa environment"
-          ></video>
         </div>
       </div>
     </div>

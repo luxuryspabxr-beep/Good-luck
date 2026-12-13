@@ -6,10 +6,10 @@ import { fileURLToPath } from 'url';
 const __dirname = fileURLToPath(new URL('.', import.meta.url));
 
 const servicePages = [
-  'relaxation-massage-buxar',
-  'aroma-wellness-buxar',
-  'body-spa-buxar',
-  'facial-glow-buxar'
+  'relaxation-massage-lucknow',
+  'aroma-wellness-lucknow',
+  'body-spa-lucknow',
+  'facial-glow-lucknow'
 ];
 
 const input = {

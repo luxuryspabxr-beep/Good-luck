@@ -5,10 +5,10 @@ import { observeElements } from './utils/helpers.js';
 import { businessConfig, getWhatsAppUrlForService } from './config/business.js';
 
 const SERVICE_SLUGS = {
-  'relaxation-massage-buxar': 'relaxation-massage',
-  'aroma-wellness-buxar': 'aroma-wellness',
-  'body-spa-buxar': 'body-spa',
-  'facial-glow-buxar': 'facial-glow'
+  'relaxation-massage-lucknow': 'relaxation-massage',
+  'aroma-wellness-lucknow': 'aroma-wellness',
+  'body-spa-lucknow': 'body-spa',
+  'facial-glow-lucknow': 'facial-glow'
 };
 
 function getServiceFromUrl() {
@@ -25,10 +25,10 @@ function initSEO() {
   const service = getServiceFromUrl();
   if (!service) return;
   
-  const title = `${service.name} in Buxar | Luxury Spa & Saloon`;
+  const title = `${service.name} in Lucknow | Goodluck Thai Spa & Salon`;
   const description = `${service.description} Book your ${service.duration} session for ₹${service.price.toLocaleString('en-IN')}.`;
-  const ogImage = `https://luxuryspasaloon.com${service.image}`;
-  const canonicalUrl = `https://luxuryspasaloon.com/${service.slug}/`;
+  const ogImage = `https://goodluckthaispaclucknow.com${service.image}`;
+  const canonicalUrl = `https://goodluckthaispaclucknow.com/${service.slug}/`;
   
   document.title = title;
   
@@ -70,11 +70,11 @@ function updateStructuredData(service, canonicalUrl, ogImage) {
     provider: {
       '@type': 'DaySpa',
       name: businessConfig.name,
-      url: 'https://luxuryspasaloon.com/'
+      url: 'https://goodluckthaispaclucknow.com/'
     },
     areaServed: {
       '@type': 'City',
-      name: 'Buxar'
+      name: 'Lucknow'
     },
     offers: {
       '@type': 'Offer',
@@ -97,13 +97,13 @@ function updateStructuredData(service, canonicalUrl, ogImage) {
         '@type': 'ListItem',
         position: 1,
         name: 'Home',
-        item: 'https://luxuryspasaloon.com/'
+        item: 'https://goodluckthaispaclucknow.com/'
       },
       {
         '@type': 'ListItem',
         position: 2,
         name: 'Services',
-        item: 'https://luxuryspasaloon.com/#services'
+        item: 'https://goodluckthaispaclucknow.com/#services'
       },
       {
         '@type': 'ListItem',
@@ -120,15 +120,15 @@ function updateStructuredData(service, canonicalUrl, ogImage) {
     '@type': 'DaySpa',
     name: businessConfig.name,
     description: businessConfig.description,
-    url: 'https://luxuryspasaloon.com/',
+    url: 'https://goodluckthaispaclucknow.com/',
     telephone: businessConfig.callPhone,
     email: businessConfig.email,
     address: {
       '@type': 'PostalAddress',
-      streetAddress: 'Hanuman Nagar, Bypass Road, Near New Bus Stand, Jaso',
-      addressLocality: 'Buxar',
-      addressRegion: 'Bihar',
-      postalCode: '802101',
+      streetAddress: 'B2, Opposite Gaurav Electric, Vibhuti Khand',
+      addressLocality: 'Gomti Nagar',
+      addressRegion: 'Lucknow',
+      postalCode: '226010',
       addressCountry: 'IN'
     },
     geo: {
@@ -136,7 +136,7 @@ function updateStructuredData(service, canonicalUrl, ogImage) {
       latitude: businessConfig.coordinates.lat,
       longitude: businessConfig.coordinates.lng
     },
-    logo: 'https://luxuryspasaloon.com/assets/images/Logo.png',
+    logo: 'https://goodluckthaispaclucknow.com/assets/images/Logo.png',
     image: businessConfig.seo.ogImage,
     sameAs: [
       businessConfig.instagram,
@@ -153,10 +153,10 @@ function updateStructuredData(service, canonicalUrl, ogImage) {
     priceRange: '₹₹',
     areaServed: {
       '@type': 'City',
-      name: 'Buxar',
+      name: 'Lucknow',
       containedInPlace: {
         '@type': 'State',
-        name: 'Bihar',
+        name: 'Uttar Pradesh',
         containedInPlace: {
           '@type': 'Country',
           name: 'India'
@@ -180,12 +180,12 @@ function updateStructuredData(service, canonicalUrl, ogImage) {
     '@context': 'https://schema.org',
     '@type': 'WebSite',
     name: businessConfig.name,
-    url: 'https://luxuryspasaloon.com/',
+    url: 'https://goodluckthaispaclucknow.com/',
     potentialAction: {
       '@type': 'SearchAction',
       target: {
         '@type': 'EntryPoint',
-        urlTemplate: 'https://luxuryspasaloon.com/?search={search_term_string}'
+        urlTemplate: 'https://goodluckthaispaclucknow.com/?search={search_term_string}'
       },
       'query-input': 'required name=search_term_string'
     }
@@ -221,7 +221,7 @@ function createServicePageSection(service) {
       
       <div class="service-page-content">
         <div class="service-page-image fade-in">
-          <img src="${service.image}" alt="${service.name} at Luxury Spa & Saloon in Buxar" loading="eager" width="800" height="600">
+          <img src="${service.image}" alt="${service.name} at Goodluck Thai Spa & Salon in Lucknow" loading="eager" width="800" height="600">
         </div>
         <div class="service-page-info fade-in">
           <h1 id="service-title" class="service-page-title">${service.name}</h1>
@@ -254,7 +254,7 @@ function createServicePageSection(service) {
           </div>
           
           <div class="service-page-location">
-            <h3>Visit Us in Buxar</h3>
+            <h3>Visit Us in Lucknow</h3>
             <address>
               ${getIcon('location')} ${businessConfig.address}<br>
               ${getIcon('clock')} ${businessConfig.hours}
@@ -273,7 +273,7 @@ function createServicePageSection(service) {
           ${businessConfig.services.filter(s => s.id !== service.id).map(s => `
             <article class="related-service-card card">
               <div class="related-service-image">
-                <img src="${s.image}" alt="${s.name} at Luxury Spa & Saloon" loading="lazy" width="400" height="300">
+                <img src="${s.image}" alt="${s.name} at Goodluck Thai Spa & Salon" loading="lazy" width="400" height="300">
               </div>
               <div class="related-service-content">
                 <h3>${s.name}</h3>

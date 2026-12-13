@@ -57,15 +57,15 @@ function initSEO() {
     '@type': 'DaySpa',
     name: businessConfig.name,
     description: businessConfig.description,
-    url: 'https://luxuryspasaloon.com/',
+    url: 'https://goodluckthaispaclucknow.com/',
     telephone: businessConfig.callPhone,
     email: businessConfig.email,
     address: {
       '@type': 'PostalAddress',
-      streetAddress: 'Hanuman Nagar, Bypass Road, Near New Bus Stand, Jaso',
-      addressLocality: 'Buxar',
-      addressRegion: 'Bihar',
-      postalCode: '802101',
+      streetAddress: 'B2, Opposite Gaurav Electric, Vibhuti Khand',
+      addressLocality: 'Gomti Nagar',
+      addressRegion: 'Lucknow',
+      postalCode: '226010',
       addressCountry: 'IN'
     },
     geo: {
@@ -73,7 +73,7 @@ function initSEO() {
       latitude: businessConfig.coordinates.lat,
       longitude: businessConfig.coordinates.lng
     },
-    logo: 'https://luxuryspasaloon.com/assets/images/Logo.png',
+    logo: 'https://goodluckthaispaclucknow.com/assets/images/Logo.png',
     image: businessConfig.seo.ogImage,
     sameAs: [
       businessConfig.instagram,
@@ -90,10 +90,10 @@ function initSEO() {
     priceRange: '₹₹',
     areaServed: {
       '@type': 'City',
-      name: 'Buxar',
+      name: 'Lucknow',
       containedInPlace: {
         '@type': 'State',
-        name: 'Bihar',
+        name: 'Uttar Pradesh',
         containedInPlace: {
           '@type': 'Country',
           name: 'India'
@@ -127,11 +127,11 @@ function initSEO() {
       provider: {
         '@type': 'DaySpa',
         name: businessConfig.name,
-        url: 'https://luxuryspasaloon.com/'
+        url: 'https://goodluckthaispaclucknow.com/'
       },
       areaServed: {
         '@type': 'City',
-        name: 'Buxar'
+        name: 'Lucknow'
       },
       offers: {
         '@type': 'Offer',
@@ -140,7 +140,7 @@ function initSEO() {
         price: service.price,
         priceCurrency: 'INR',
         availability: 'https://schema.org/InStock',
-        url: `https://luxuryspasaloon.com/${service.slug}/`
+        url: `https://goodluckthaispaclucknow.com/${service.slug}/`
       },
       serviceType: service.category
     };
@@ -175,12 +175,12 @@ function initSEO() {
     '@context': 'https://schema.org',
     '@type': 'WebSite',
     name: businessConfig.name,
-    url: 'https://luxuryspasaloon.com/',
+    url: 'https://goodluckthaispaclucknow.com/',
     potentialAction: {
       '@type': 'SearchAction',
       target: {
         '@type': 'EntryPoint',
-        urlTemplate: 'https://luxuryspasaloon.com/?search={search_term_string}'
+        urlTemplate: 'https://goodluckthaispaclucknow.com/?search={search_term_string}'
       },
       'query-input': 'required name=search_term_string'
     }
@@ -200,7 +200,7 @@ function initSEO() {
         '@type': 'ListItem',
         position: 1,
         name: 'Home',
-        item: 'https://luxuryspasaloon.com/'
+        item: 'https://goodluckthaispaclucknow.com/'
       }
     ]
   };

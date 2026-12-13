@@ -20,7 +20,6 @@ export function createFooterSection() {
         <div class="footer-brand fade-in">
           <a href="#hero" class="footer-logo" aria-label="${businessConfig.name} - Home">
             <img src="/assets/images/Logo.png" alt="${businessConfig.name}" class="footer-logo-image">
-            <span class="logo-text">${businessConfig.name}</span>
           </a>
           <p class="footer-description">${businessConfig.description}</p>
           <div class="footer-social">

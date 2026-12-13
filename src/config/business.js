@@ -1,23 +1,23 @@
 export const businessConfig = {
-  name: "Luxury Spa & Saloon",
+  name: "Goodluck Thai Spa & Salon",
   tagline: "Relax. Rejuvenate. Feel Your Best.",
-  description: "Luxury Spa & Saloon is a premium local wellness and beauty destination in Buxar, Bihar, offering a relaxing environment and professional spa and saloon services.",
-  location: "Buxar, Bihar",
-  address: "Hanuman Nagar, Bypass Road, Near New Bus Stand, Jaso, Buxar, Bihar – 802101",
-  phone: "+91 9942469609",
-  callPhone: "+91 9942469609",
-  whatsapp: "919942467567",
-  whatsappMessage: "Hi Luxury Spa & Saloon, I would like to book an appointment.\n\nService: ______\nPreferred Date: ______\nPreferred Time: ______",
+  description: "Goodluck Thai Spa & Salon is a premium massage spa offering authentic Thai spa therapies and professional salon services in Gomti Nagar, Lucknow, Uttar Pradesh.",
+  location: "Gomti Nagar, Lucknow, Uttar Pradesh",
+  address: "B2, Opposite Gaurav Electric, Vibhuti Khand, Gomti Nagar, Lucknow, Uttar Pradesh – 226010",
+  phone: "+91 7393 953379",
+  callPhone: "+91 7393 953379",
+  whatsapp: "917393953379",
+  whatsappMessage: "Hi Goodluck Thai Spa & Salon, I would like to book an appointment.\n\nService: ______\nPreferred Date: ______\nPreferred Time: ______",
   hours: "11:00 AM – 9:00 PM",
-  email: "hello@luxuryspasaloon.com",
-  instagram: "https://www.instagram.com/luxuryspabuxar/",
-  facebook: "https://www.facebook.com/profile.php?id=61595120671040",
-  googleMaps: "https://maps.google.com/?q=Hanuman+Nagar+Bypass+Road+Near+New+Bus+Stand+Jaso+Buxar+Bihar+802101",
-  coordinates: { lat: 25.5625, lng: 83.9745 },
+  email: "contact@goodluckthaispa.com",
+  instagram: "https://www.instagram.com/goodluckthai.spa/",
+  facebook: "https://www.facebook.com/goodluckthai.spa/",
+  googleMaps: "https://share.google/58oS3wkSdmUAnkWIf",
+  coordinates: { lat: 26.8389, lng: 80.9798 },
   seo: {
-    title: "Luxury Spa & Saloon in Buxar, Bihar | Official Website",
-    description: "Visit Luxury Spa & Saloon in Buxar, Bihar. Explore our spa services, location, opening hours and contact details. Book your appointment today.",
-    ogImage: "https://luxuryspasaloon.com/assets/images/og-image.jpg"
+    title: "Goodluck Thai Spa & Salon | Massage Spa in Gomti Nagar, Lucknow",
+    description: "Goodluck Thai Spa & Salon in Vibhuti Khand, Gomti Nagar, Lucknow offers a relaxing spa experience. Contact us for service details, pricing and appointment bookings.",
+    ogImage: "https://goodluckthaispaclucknow.com/assets/images/og-image.jpg"
   },
   trustBadges: [
     "Professional Service",
@@ -36,9 +36,9 @@ export const businessConfig = {
       description: "A gentle, soothing massage designed to melt away stress and promote deep relaxation.",
       price: 999,
       duration: "60 min",
-      image: "/assets/images/gallery/imgn 2.png",
+      image: "https://images.unsplash.com/photo-1544161515-4ab6ce6db874?w=800&q=80",
       category: "massage",
-      slug: "relaxation-massage-buxar"
+      slug: "relaxation-massage-lucknow"
     },
     {
       id: "aroma-wellness",
@@ -46,9 +46,9 @@ export const businessConfig = {
       description: "Therapeutic aromatherapy combined with gentle massage techniques for holistic wellness.",
       price: 1299,
       duration: "60 min",
-      image: "/assets/images/gallery/img3.png",
+      image: "https://images.unsplash.com/photo-1515377905703-c4788e51af15?w=800&q=80",
       category: "wellness",
-      slug: "aroma-wellness-buxar"
+      slug: "aroma-wellness-lucknow"
     },
     {
       id: "body-spa",
@@ -56,9 +56,9 @@ export const businessConfig = {
       description: "Complete body treatment including exfoliation, wrap, and moisturizing for radiant skin.",
       price: 1499,
       duration: "75 min",
-      image: "/assets/images/gallery/img4.png",
+      image: "https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=800&q=80",
       category: "body",
-      slug: "body-spa-buxar"
+      slug: "body-spa-lucknow"
     },
     {
       id: "facial-glow",
@@ -66,9 +66,9 @@ export const businessConfig = {
       description: "Customized facial treatment tailored to your skin type for a healthy, glowing complexion.",
       price: 899,
       duration: "45 min",
-      image: "/assets/images/gallery/img5.png",
+      image: "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?w=800&q=80",
       category: "facial",
-      slug: "facial-glow-buxar"
+      slug: "facial-glow-lucknow"
     }
   ],
   features: [
@@ -113,43 +113,43 @@ export const businessConfig = {
     {
       id: "entrance",
       title: "Spa Entrance",
-      image: "/assets/images/gallery/spa img 1.png",
-      thumb: "/assets/images/gallery/spa img 1.png",
-      alt: "Luxury Spa & Saloon entrance in Buxar"
+      image: "https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=1200&q=80",
+      thumb: "https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=400&q=80",
+      alt: "Goodluck Thai Spa & Salon entrance in Lucknow"
     },
     {
       id: "reception",
       title: "Reception Area",
-      image: "/assets/images/gallery/spa img 1.png",
-      thumb: "/assets/images/gallery/spa img 1.png",
+      image: "https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?w=1200&q=80",
+      thumb: "https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?w=400&q=80",
       alt: "Warm and welcoming reception area"
     },
     {
       id: "interior",
       title: "Spa Interior",
-      image: "/assets/images/gallery/spa img 1.png",
-      thumb: "/assets/images/gallery/spa img 1.png",
+      image: "https://images.unsplash.com/photo-1544161515-4ab6ce6db874?w=1200&q=80",
+      thumb: "https://images.unsplash.com/photo-1544161515-4ab6ce6db874?w=400&q=80",
       alt: "Calm and elegant spa interior"
     },
     {
       id: "treatment-room",
-      title: "Treatment Room",
-      image: "/assets/images/gallery/spa img 1.png",
-      thumb: "/assets/images/gallery/spa img 1.png",
+      title: "Peaceful treatment room",
+      image: "https://images.unsplash.com/photo-1560066984-138dadb4c035?w=1200&q=80",
+      thumb: "https://images.unsplash.com/photo-1560066984-138dadb4c035?w=400&q=80",
       alt: "Peaceful treatment room"
     },
     {
       id: "relaxation",
       title: "Relaxation Area",
-      image: "/assets/images/gallery/spa img 1.png",
-      thumb: "/assets/images/gallery/spa img 1.png",
+      image: "https://images.unsplash.com/photo-1515377905703-c4788e51af15?w=1200&q=80",
+      thumb: "https://images.unsplash.com/photo-1515377905703-c4788e51af15?w=400&q=80",
       alt: "Serene relaxation space"
     },
     {
       id: "experience",
       title: "Service Experience",
-      image: "/assets/images/gallery/spa img 1.png",
-      thumb: "/assets/images/gallery/spa img 1.png",
+      image: "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?w=1200&q=80",
+      thumb: "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?w=400&q=80",
       alt: "Spa service experience"
     }
   ],
@@ -165,7 +165,7 @@ export const businessConfig = {
     {
       id: "review-2",
       rating: 5,
-      text: "Had the aroma wellness session and it was amazing. Felt completely refreshed afterwards. Highly recommend!",
+      text: "Had an amazing session. Felt completely refreshed afterwards. Highly recommend!",
       author: "Rajesh K.",
       date: "2024-02-20",
       verified: true
@@ -173,7 +173,7 @@ export const businessConfig = {
     {
       id: "review-3",
       rating: 4,
-      text: "Great value for money. The body spa package was thorough and the therapist was very skilled.",
+      text: "Great value for money. The therapist was very skilled and professional.",
       author: "Anita M.",
       date: "2024-03-10",
       verified: true
@@ -181,7 +181,7 @@ export const businessConfig = {
     {
       id: "review-4",
       rating: 5,
-      text: "Perfect place to unwind after a long week. The facial left my skin glowing. Will definitely return.",
+      text: "Perfect place to unwind after a long week. Will definitely return.",
       author: "Neha P.",
       date: "2024-03-28",
       verified: true
@@ -189,10 +189,10 @@ export const businessConfig = {
   ],
   about: {
     title: "A Space Designed for Relaxation",
-    description: "Luxury Spa & Saloon is a local wellness destination focused on creating a calm and comfortable environment where guests can take a break from their busy routine. Our team is dedicated to providing personalized care in a peaceful setting.",
-    image: "/assets/images/gallery/spa img 1.png",
+    description: "Goodluck Thai Spa & Salon is a local wellness destination in Lucknow focused on creating a calm and comfortable environment where guests can take a break from their busy routine. Our team is dedicated to providing personalized care in a peaceful setting.",
+    image: "https://images.unsplash.com/photo-1544161515-4ab6ce6db874?w=1200&q=80",
     infoCards: [
-      { label: "Location", value: "Buxar, Bihar" },
+      { label: "Location", value: "Gomti Nagar, Lucknow" },
       { label: "Hours", value: "11:00 AM – 9:00 PM" },
       { label: "Appointments", value: "WhatsApp / Phone" }
     ]
@@ -232,7 +232,7 @@ export const businessConfig = {
       { label: "Terms", href: "#terms" },
       { label: "Cancellation Policy", href: "#cancellation" }
     ],
-    copyright: "© 2026 Luxury Spa & Saloon. All rights reserved."
+    copyright: "© 2026 Goodluck Thai Spa & Salon. All rights reserved."
   }
 };
 

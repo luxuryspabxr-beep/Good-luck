@@ -9,7 +9,6 @@ export function createHeader() {
     <div class="header-container container">
       <a href="#hero" class="header-logo" aria-label="${businessConfig.name} - Home">
         <img src="/assets/images/Logo.png" alt="${businessConfig.name}" class="header-logo-image">
-        <span class="logo-text">${businessConfig.name}</span>
       </a>
       
       <nav class="header-nav" aria-label="Main navigation">

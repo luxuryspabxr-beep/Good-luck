@@ -49,18 +49,6 @@ export function createLocationSection() {
             ${mapBtn.outerHTML}
           </div>
         </div>
-        <div class="location-map fade-in">
-          <iframe
-            src="${mapEmbedUrl}"
-            width="100%"
-            height="100%"
-            style="border: 0; border-radius: var(--radius-xl);"
-            allowFullScreen=""
-            loading="lazy"
-            referrerPolicy="no-referrer-when-downgrade"
-            title="Luxury Spa & Saloon Location"
-          ></iframe>
-        </div>
       </div>
     </div>
   `;
